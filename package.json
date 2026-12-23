@@ -1,0 +1,14 @@
+{
+  "name": "loopmates",
+  "version": "1.0.0",
+  "description": "LoopMates — a free skill-swap platform for college students with direct (2-way) and three-way (3-way) loop matching.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "node backend/seed.js",
+    "reset": "node backend/seed.js --reset"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
